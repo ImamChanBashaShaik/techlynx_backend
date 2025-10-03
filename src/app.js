@@ -4,7 +4,6 @@ import cors from "cors";
 import dotenv from "dotenv";
 import mysql from "mysql2/promise";
 import careerRoutes from "./routes/careers.js";
-import { sendApplicationEmails } from "../mailer.js";
 
 dotenv.config();
 const app = express();

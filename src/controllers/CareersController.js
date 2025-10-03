@@ -2,7 +2,6 @@
 import pool from "../config/db.js";
 import fs from "fs";
 import path from "path";
-import { sendApplicationEmails } from "../../mailer.js";
 
 // ===============================
 // Submit application
